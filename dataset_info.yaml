@@ -1,0 +1,125 @@
+Berlin:
+  hsi_channel_num: 244
+  slar_channel_num: 4
+  info:
+    - berlin_gt.mat
+    - berlin_hsi.mat
+    - berlin_sar.mat
+  keys:
+    - berlin_hsi
+    - berlin_sar
+    - berlin_gt
+  image_h: 1723
+  image_w: 476
+  pca_num: 30
+  num_classes: 8
+  expand: 0.75
+  window_size: 11
+  d_state: 16
+  num_layer: 2
+
+Houston2018:
+  hsi_channel_num: 50
+  slar_channel_num: 1
+  info: 
+    - 2018houston_gt.mat
+    - 2018houston_hsi.mat
+    - 2018houston_lidar.mat
+  keys:
+    - houston_hsi
+    - houston_lidar
+    - houston_gt
+  image_h: 1202
+  image_w: 4768
+  pca_num: 30
+  num_classes: 20
+  num_heads: 8
+  expand: 0.75
+  window_size: 11
+  d_state: 16
+  num_layer: 2
+
+Augsburg:
+  hsi_channel_num: 180
+  slar_channel_num: 4
+  info: 
+    - augsburg_gt.mat
+    - augsburg_hsi.mat
+    - augsburg_sar.mat
+  keys:
+    - augsburg_hsi
+    - augsburg_sar
+    - augsburg_gt
+  image_h: 332
+  image_w: 485
+  pca_num: 30
+  num_classes: 7
+  embed_dim: 256
+  num_heads: 8
+  window_size: 11
+  d_state: 8
+  expand: 0.75
+  num_layer: 1
+
+Houston2013:
+  hsi_channel_num: 144
+  slar_channel_num: 1
+  info: 
+    - 2013houston_gt.mat
+    - 2013houston_hsi.mat
+    - 2013houston_lidar.mat
+  keys:
+    - houston_hsi
+    - houston_lidar
+    - gt
+  image_h: 349
+  image_w: 1905
+  pca_num: 30
+  num_classes: 15
+  embed_dim: 256
+  window_size: 11
+  d_state: 16
+  num_layer: 1
+  expand: 0.75
+
+Muufl:
+  hsi_channel_num: 64
+  slar_channel_num: 2
+  info:
+    - muufl_gt.mat
+    - muufl_hsi.mat
+    - muufl_lidar.mat
+  keys:
+    - muufl_hsi
+    - muufl_lidar
+    - muufl_gt
+  image_h: 329
+  image_w: 220
+  pca_num: 30
+  num_classes: 11
+  embed_dim: 256
+  window_size: 11
+  d_state: 16
+  num_layer: 1
+  expand: 0.75
+
+Trento:
+  hsi_channel_num: 63
+  slar_channel_num: 1
+  info:
+    - trento_gt.mat
+    - trento_hsi.mat
+    - trento_lidar.mat
+  keys:
+    - HSI
+    - LiDAR
+    - gt
+  image_h: 166
+  image_w: 600
+  pca_num: 30
+  num_classes: 6
+  embed_dim: 256
+  window_size: 11
+  d_state: 16
+  num_layer: 1
+  expand: 0.75

@@ -1,0 +1,197 @@
+[2025-11-08 11:28:39 PM-train.py-INFO:********************start train!********************]
+[2025-11-08 11:28:39 PM-train.py-INFO:Config--epoch:40; lr:0.0001; batch_size:64;]
+[2025-11-08 11:29:29 PM-train.py-INFO:Loading data, including 10787 training images and 2008123 test images]
+[2025-11-08 11:29:30 PM-train.py-INFO:Model Parameters: 2,687,932.0]
+[2025-11-08 11:29:30 PM-train.py-INFO:Model FLOPs: 0.2419 GFLOPs]
+[2025-11-08 11:29:40 PM-train.py-INFO:Epoch [001/040], Loss_train_avg: 0.9252, acc_avg:0.7131, Train Time: 10.48s]
+[2025-11-08 11:29:40 PM-train.py-INFO:Epoch [001/040] completed, Time: 10.48s]
+[2025-11-08 11:29:51 PM-train.py-INFO:Epoch [002/040], Loss_train_avg: 0.4350, acc_avg:0.8559, Train Time: 10.55s]
+[2025-11-08 11:29:51 PM-train.py-INFO:Epoch [002/040] completed, Time: 21.03s]
+[2025-11-08 11:30:02 PM-train.py-INFO:Epoch [003/040], Loss_train_avg: 0.3248, acc_avg:0.8909, Train Time: 10.55s]
+[2025-11-08 11:30:02 PM-train.py-INFO:Epoch [003/040] completed, Time: 31.58s]
+[2025-11-08 11:30:12 PM-train.py-INFO:Epoch [004/040], Loss_train_avg: 0.2576, acc_avg:0.9194, Train Time: 10.55s]
+[2025-11-08 11:30:12 PM-train.py-INFO:Epoch [004/040] completed, Time: 42.14s]
+[2025-11-08 11:30:23 PM-train.py-INFO:Epoch [005/040], Loss_train_avg: 0.1921, acc_avg:0.9411, Train Time: 10.57s]
+[2025-11-08 11:30:23 PM-train.py-INFO:Epoch [005/040] completed, Time: 52.71s]
+[2025-11-08 11:30:33 PM-train.py-INFO:Epoch [006/040], Loss_train_avg: 0.1487, acc_avg:0.9565, Train Time: 10.67s]
+[2025-11-08 11:30:33 PM-train.py-INFO:Epoch [006/040] completed, Time: 63.38s]
+[2025-11-08 11:30:44 PM-train.py-INFO:Epoch [007/040], Loss_train_avg: 0.1087, acc_avg:0.9724, Train Time: 10.56s]
+[2025-11-08 11:30:44 PM-train.py-INFO:Epoch [007/040] completed, Time: 73.94s]
+[2025-11-08 11:30:54 PM-train.py-INFO:Epoch [008/040], Loss_train_avg: 0.0800, acc_avg:0.9813, Train Time: 10.55s]
+[2025-11-08 11:30:54 PM-train.py-INFO:Epoch [008/040] completed, Time: 84.49s]
+[2025-11-08 11:31:05 PM-train.py-INFO:Epoch [009/040], Loss_train_avg: 0.0644, acc_avg:0.9846, Train Time: 10.56s]
+[2025-11-08 11:31:05 PM-train.py-INFO:Epoch [009/040] completed, Time: 95.05s]
+[2025-11-08 11:31:16 PM-train.py-INFO:Epoch [010/040], Loss_train_avg: 0.0432, acc_avg:0.9911, Train Time: 10.56s]
+[2025-11-08 11:31:16 PM-train.py-INFO:Epoch [010/040] completed, Time: 105.61s]
+[2025-11-08 11:31:26 PM-train.py-INFO:Epoch [011/040], Loss_train_avg: 0.0354, acc_avg:0.9917, Train Time: 10.57s]
+[2025-11-08 11:31:26 PM-train.py-INFO:Epoch [011/040] completed, Time: 116.18s]
+[2025-11-08 11:31:37 PM-train.py-INFO:Epoch [012/040], Loss_train_avg: 0.0258, acc_avg:0.9949, Train Time: 10.56s]
+[2025-11-08 11:31:37 PM-train.py-INFO:Epoch [012/040] completed, Time: 126.75s]
+[2025-11-08 11:31:47 PM-train.py-INFO:Epoch [013/040], Loss_train_avg: 0.0185, acc_avg:0.9968, Train Time: 10.55s]
+[2025-11-08 11:31:47 PM-train.py-INFO:Epoch [013/040] completed, Time: 137.30s]
+[2025-11-08 11:31:58 PM-train.py-INFO:Epoch [014/040], Loss_train_avg: 0.0154, acc_avg:0.9970, Train Time: 10.57s]
+[2025-11-08 11:31:58 PM-train.py-INFO:Epoch [014/040] completed, Time: 147.87s]
+[2025-11-08 11:32:08 PM-train.py-INFO:Epoch [015/040], Loss_train_avg: 0.0141, acc_avg:0.9967, Train Time: 10.57s]
+[2025-11-08 11:32:08 PM-train.py-INFO:Epoch [015/040] completed, Time: 158.43s]
+[2025-11-08 11:32:19 PM-train.py-INFO:Epoch [016/040], Loss_train_avg: 0.0107, acc_avg:0.9980, Train Time: 10.57s]
+[2025-11-08 11:32:19 PM-train.py-INFO:Epoch [016/040] completed, Time: 169.00s]
+[2025-11-08 11:32:30 PM-train.py-INFO:Epoch [017/040], Loss_train_avg: 0.0095, acc_avg:0.9986, Train Time: 11.22s]
+[2025-11-08 11:32:30 PM-train.py-INFO:Epoch [017/040] completed, Time: 180.23s]
+[2025-11-08 11:32:42 PM-train.py-INFO:Epoch [018/040], Loss_train_avg: 0.0077, acc_avg:0.9986, Train Time: 11.40s]
+[2025-11-08 11:32:42 PM-train.py-INFO:Epoch [018/040] completed, Time: 191.63s]
+[2025-11-08 11:32:53 PM-train.py-INFO:Epoch [019/040], Loss_train_avg: 0.0064, acc_avg:0.9989, Train Time: 11.57s]
+[2025-11-08 11:32:53 PM-train.py-INFO:Epoch [019/040] completed, Time: 203.20s]
+[2025-11-08 11:33:05 PM-train.py-INFO:Epoch [020/040], Loss_train_avg: 0.0055, acc_avg:0.9987, Train Time: 11.41s]
+[2025-11-08 11:33:05 PM-train.py-INFO:Epoch [020/040] completed, Time: 214.61s]
+[2025-11-08 11:33:15 PM-train.py-INFO:Epoch [021/040], Loss_train_avg: 0.0081, acc_avg:0.9984, Train Time: 10.65s]
+[2025-11-08 11:33:15 PM-train.py-INFO:Epoch [021/040] completed, Time: 225.25s]
+[2025-11-08 11:33:27 PM-train.py-INFO:Epoch [022/040], Loss_train_avg: 0.0053, acc_avg:0.9991, Train Time: 11.52s]
+[2025-11-08 11:33:27 PM-train.py-INFO:Epoch [022/040] completed, Time: 236.77s]
+[2025-11-08 11:33:38 PM-train.py-INFO:Epoch [023/040], Loss_train_avg: 0.0076, acc_avg:0.9977, Train Time: 11.53s]
+[2025-11-08 11:33:38 PM-train.py-INFO:Epoch [023/040] completed, Time: 248.31s]
+[2025-11-08 11:33:49 PM-train.py-INFO:Epoch [024/040], Loss_train_avg: 0.0033, acc_avg:0.9996, Train Time: 11.16s]
+[2025-11-08 11:33:49 PM-train.py-INFO:Epoch [024/040] completed, Time: 259.46s]
+[2025-11-08 11:34:00 PM-train.py-INFO:Epoch [025/040], Loss_train_avg: 0.0048, acc_avg:0.9989, Train Time: 10.56s]
+[2025-11-08 11:34:00 PM-train.py-INFO:Epoch [025/040] completed, Time: 270.02s]
+[2025-11-08 11:34:11 PM-train.py-INFO:Epoch [026/040], Loss_train_avg: 0.0035, acc_avg:0.9994, Train Time: 10.55s]
+[2025-11-08 11:34:11 PM-train.py-INFO:Epoch [026/040] completed, Time: 280.58s]
+[2025-11-08 11:34:21 PM-train.py-INFO:Epoch [027/040], Loss_train_avg: 0.0020, acc_avg:0.9996, Train Time: 10.56s]
+[2025-11-08 11:34:21 PM-train.py-INFO:Epoch [027/040] completed, Time: 291.13s]
+[2025-11-08 11:34:32 PM-train.py-INFO:Epoch [028/040], Loss_train_avg: 0.0030, acc_avg:0.9993, Train Time: 10.56s]
+[2025-11-08 11:34:32 PM-train.py-INFO:Epoch [028/040] completed, Time: 301.69s]
+[2025-11-08 11:34:42 PM-train.py-INFO:Epoch [029/040], Loss_train_avg: 0.0022, acc_avg:0.9996, Train Time: 10.55s]
+[2025-11-08 11:34:42 PM-train.py-INFO:Epoch [029/040] completed, Time: 312.24s]
+[2025-11-08 11:34:53 PM-train.py-INFO:Epoch [030/040], Loss_train_avg: 0.0062, acc_avg:0.9989, Train Time: 10.56s]
+[2025-11-08 11:34:53 PM-train.py-INFO:Epoch [030/040] completed, Time: 322.80s]
+[2025-11-08 11:35:03 PM-train.py-INFO:Epoch [031/040], Loss_train_avg: 0.0040, acc_avg:0.9993, Train Time: 10.56s]
+[2025-11-08 11:35:03 PM-train.py-INFO:Epoch [031/040] completed, Time: 333.36s]
+[2025-11-08 11:35:14 PM-train.py-INFO:Epoch [032/040], Loss_train_avg: 0.0063, acc_avg:0.9983, Train Time: 10.56s]
+[2025-11-08 11:35:14 PM-train.py-INFO:Epoch [032/040] completed, Time: 343.92s]
+[2025-11-08 11:35:24 PM-train.py-INFO:Epoch [033/040], Loss_train_avg: 0.0032, acc_avg:0.9993, Train Time: 10.57s]
+[2025-11-08 11:35:24 PM-train.py-INFO:Epoch [033/040] completed, Time: 354.49s]
+[2025-11-08 11:35:35 PM-train.py-INFO:Epoch [034/040], Loss_train_avg: 0.0014, acc_avg:0.9999, Train Time: 10.56s]
+[2025-11-08 11:35:35 PM-train.py-INFO:Epoch [034/040] completed, Time: 365.05s]
+[2025-11-08 11:35:46 PM-train.py-INFO:Epoch [035/040], Loss_train_avg: 0.0015, acc_avg:0.9998, Train Time: 10.57s]
+[2025-11-08 11:35:46 PM-train.py-INFO:Epoch [035/040] completed, Time: 375.62s]
+[2025-11-08 11:35:56 PM-train.py-INFO:Epoch [036/040], Loss_train_avg: 0.0082, acc_avg:0.9977, Train Time: 10.57s]
+[2025-11-08 11:35:56 PM-train.py-INFO:Epoch [036/040] completed, Time: 386.20s]
+[2025-11-08 11:36:07 PM-train.py-INFO:Epoch [037/040], Loss_train_avg: 0.0063, acc_avg:0.9982, Train Time: 10.58s]
+[2025-11-08 11:36:07 PM-train.py-INFO:Epoch [037/040] completed, Time: 396.78s]
+[2025-11-08 11:36:17 PM-train.py-INFO:Epoch [038/040], Loss_train_avg: 0.0041, acc_avg:0.9988, Train Time: 10.67s]
+[2025-11-08 11:36:17 PM-train.py-INFO:Epoch [038/040] completed, Time: 407.45s]
+[2025-11-08 11:36:28 PM-train.py-INFO:Epoch [039/040], Loss_train_avg: 0.0022, acc_avg:0.9993, Train Time: 10.57s]
+[2025-11-08 11:36:28 PM-train.py-INFO:Epoch [039/040] completed, Time: 418.02s]
+[2025-11-08 11:36:39 PM-train.py-INFO:Epoch [040/040], Loss_train_avg: 0.0041, acc_avg:0.9993, Train Time: 10.56s]
+[2025-11-08 11:36:39 PM-train.py-INFO:Epoch [040/040] completed, Time: 428.66s]
+[2025-11-08 11:46:23 PM-utility.py-INFO:
+              precision    recall  f1-score   support
+
+           1     0.8998    0.7655    0.8272     38805
+           2     0.8982    0.9684    0.9320    129008
+           3     0.9771    1.0000    0.9884      2436
+           4     0.9212    0.9829    0.9511     53779
+           5     0.8486    0.9645    0.9028     19872
+           6     0.9668    0.9965    0.9814     17764
+           7     0.9249    1.0000    0.9610       764
+           8     0.8373    0.9562    0.8928    157995
+           9     0.9921    0.9533    0.9723    893769
+          10     0.8536    0.7530    0.8002    182283
+          11     0.8058    0.7534    0.7787    135035
+          12     0.1642    0.8906    0.2772      5759
+          13     0.8455    0.8369    0.8412    184438
+          14     0.8209    0.9028    0.8599     39044
+          15     0.9832    0.9966    0.9898     27448
+          16     0.9341    0.9727    0.9530     45473
+          17     0.8441    1.0000    0.9155       287
+          18     0.9227    0.9622    0.9420     25989
+          19     0.9646    0.9895    0.9769     21179
+          20     0.9977    0.9989    0.9983     26996
+
+    accuracy                         0.9109   2008123
+   macro avg     0.8701    0.9322    0.8871   2008123
+weighted avg     0.9217    0.9109    0.9144   2008123
+]
+[2025-11-08 11:46:23 PM-utility.py-INFO:Overall accuracy (%) 91.0914]
+[2025-11-08 11:46:23 PM-utility.py-INFO:Average accuracy (%) 93.2193]
+[2025-11-08 11:46:23 PM-utility.py-INFO:Kappa accuracy (%) 88.5103]
+[2025-11-08 11:46:23 PM-utility.py-INFO:
+[[ 29704   8891      0     13      8      0      0     20      0      0
+     152      0     16      0      0      0      0      1      0      0]
+ [  2975 124933      0     20    189      0      0     22     14      2
+     681      9    157      4      0      0      0      2      0      0]
+ [     0      0   2436      0      0      0      0      0      0      0
+       0      0      0      0      0      0      0      0      0      0]
+ [     0    215      0  52858     74      0      0    173     81     58
+     271      6     32      0      0      0      0      0     11      0]
+ [     0     40      0     52  19167      0      0    197     37      7
+      65      8     98      6      0     58      0    137      0      0]
+ [     0      0      0      0      0  17702      0      0      0     62
+       0      0      0      0      0      0      0      0      0      0]
+ [     0      0      0      0      0      0    764      0      0      0
+       0      0      0      0      0      0      0      0      0      0]
+ [     2     75      0    545    601      3      0 151069   3615    390
+    1226      7    281     23      1      1      0     37     82     37]
+ [    33    516      0   1452    993     20     60  24868 852065   2763
+    8821    865    505     51      2     43      0    400    310      2]
+ [     0    431     57    807    438    136      2    905    478 137265
+    9230  12393  16199   1213    241   1972     51    388     70      7]
+ [   264   2770      0   1488    927    426      0   2642   2322   9367
+  101738   4754   7168    377     88    159      0    325    216      4]
+ [     0      0      0      0      0      0      0      0      0    263
+      35   5129    317      0      0     14      0      1      0      0]
+ [    32   1187      0    142     92     23      0    515    140  10130
+    3928   7332 154348   5996     42    212      2    255     50     12]
+ [     0     30      0      0      0      0      0      0      0     39
+      46    474   3203  35249      0      0      0      0      3      0]
+ [     0      0      0      0      0      0      0      0      0     12
+      26      2     29      0  27354      0      0      0     25      0]
+ [     0      4      0      0      2      0      0      0      1    356
+       1    182    158      0      0  44230      0    539      0      0]
+ [     0      0      0      0      0      0      0      0      0      0
+       0      0      0      0      0      0    287      0      0      0]
+ [     0      2      0      0     96      0      0     17     35     47
+      30     80     28      2      0    645      0  25006      1      0]
+ [     0      0      0      0      0      0      0      1     25     48
+       4      2      3     20     93     16      0     10  20957      0]
+ [     0      0      0      0      0      0      0      0     28      0
+       0      0      0      1      0      0      0      0      0  26967]]]
+[2025-11-08 11:46:23 PM-train.py-INFO:Final Model Evaluation - OA: 91.0914, AA: 93.2193, Kappa: 88.5103, Test Time: 584.60s]
+[2025-11-08 11:46:23 PM-train.py-INFO:
+================================================================================]
+[2025-11-08 11:46:23 PM-train.py-INFO:FINAL RESULTS SUMMARY]
+[2025-11-08 11:46:23 PM-train.py-INFO:================================================================================]
+[2025-11-08 11:46:23 PM-train.py-INFO:Dataset: Houston2018]
+[2025-11-08 11:46:23 PM-train.py-INFO:Overall Accuracy (OA): 91.0914]
+[2025-11-08 11:46:23 PM-train.py-INFO:Average Accuracy (AA): 93.2193]
+[2025-11-08 11:46:23 PM-train.py-INFO:Kappa: 88.5103]
+[2025-11-08 11:46:23 PM-train.py-INFO:Final Epoch: 40]
+[2025-11-08 11:46:23 PM-train.py-INFO:Model Parameters: 2,687,932.0]
+[2025-11-08 11:46:23 PM-train.py-INFO:Model FLOPs: 0.2419 G]
+[2025-11-08 11:46:23 PM-train.py-INFO:Average Train Time per Epoch: 10.71s]
+[2025-11-08 11:46:23 PM-train.py-INFO:Test Time: 584.60s]
+[2025-11-08 11:46:23 PM-train.py-INFO:Total Training Time: 1013.27s]
+[2025-11-08 11:46:23 PM-train.py-INFO:
+Per-class Accuracy:]
+[2025-11-08 11:46:23 PM-train.py-INFO:  Class 1: 76.5468]
+[2025-11-08 11:46:23 PM-train.py-INFO:  Class 2: 96.8413]
+[2025-11-08 11:46:23 PM-train.py-INFO:  Class 3: 100.0000]
+[2025-11-08 11:46:23 PM-train.py-INFO:  Class 4: 98.2874]
+[2025-11-08 11:46:23 PM-train.py-INFO:  Class 5: 96.4523]
+[2025-11-08 11:46:23 PM-train.py-INFO:  Class 6: 99.6510]
+[2025-11-08 11:46:23 PM-train.py-INFO:  Class 7: 100.0000]
+[2025-11-08 11:46:23 PM-train.py-INFO:  Class 8: 95.6163]
+[2025-11-08 11:46:23 PM-train.py-INFO:  Class 9: 95.3339]
+[2025-11-08 11:46:23 PM-train.py-INFO:  Class 10: 75.3032]
+[2025-11-08 11:46:23 PM-train.py-INFO:  Class 11: 75.3419]
+[2025-11-08 11:46:23 PM-train.py-INFO:  Class 12: 89.0606]
+[2025-11-08 11:46:23 PM-train.py-INFO:  Class 13: 83.6856]
+[2025-11-08 11:46:23 PM-train.py-INFO:  Class 14: 90.2802]
+[2025-11-08 11:46:23 PM-train.py-INFO:  Class 15: 99.6575]
+[2025-11-08 11:46:23 PM-train.py-INFO:  Class 16: 97.2665]
+[2025-11-08 11:46:23 PM-train.py-INFO:  Class 17: 100.0000]
+[2025-11-08 11:46:23 PM-train.py-INFO:  Class 18: 96.2176]
+[2025-11-08 11:46:23 PM-train.py-INFO:  Class 19: 98.9518]
+[2025-11-08 11:46:23 PM-train.py-INFO:  Class 20: 99.8926]
+[2025-11-08 11:46:23 PM-train.py-INFO:================================================================================]
+[2025-11-08 11:46:23 PM-train.py-INFO:开始生成全像素分类图...]
+[2025-11-09 12:08:43 AM-train.py-INFO:全像素分类图已保存至: ./Houston2018/classification_maps/Houston2018_final_model_epoch_40_OA_91.0914_all.png]
